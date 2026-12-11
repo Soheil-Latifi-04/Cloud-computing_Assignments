@@ -1,0 +1,6 @@
+bin/
+logs/
+.idea/
+.vscode/
+*.iml
+*.zip

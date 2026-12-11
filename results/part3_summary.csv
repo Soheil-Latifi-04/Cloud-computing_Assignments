@@ -1,0 +1,5 @@
+policy,activeHostsMean,activeHostsStd,cpuUtilMean,cpuUtilStd,ramUtilMean,ramUtilStd,makespanMean,makespanStd,avgResponseTimeMean,avgResponseTimeStd,energyMean,energyStd
+FirstFit,4.00,0.00,0.9063,0.0000,0.4531,0.0000,115.62,9.08,38.68,1.79,255807.0,20087.8
+BestFit,6.00,0.00,0.8750,0.0000,0.4375,0.0000,115.62,9.08,38.68,1.79,260142.8,20428.3
+WorstFit,6.00,0.00,0.4375,0.0000,0.2188,0.0000,115.62,9.08,38.68,1.79,359864.1,28259.1
+Default(Simple),12.00,0.00,0.3281,0.0000,0.1641,0.0000,115.62,9.08,38.68,1.79,483431.9,37962.5
