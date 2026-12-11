@@ -4,8 +4,6 @@ package org.cloudbus.cloudsim.examples;
  * Personalized parameters of the assignment (exe2Cloud.docx, section 3).
  *
  * S = last 4 digits of YOUR student ID.
- *
- * !!! TODO: change S to your own value BEFORE running / submitting !!!
  * Everything else is derived automatically from it:
  *   Hosts      = 10 + (S mod 6) * 2
  *   VMs        = Hosts * (2 + (S mod 3))
@@ -14,7 +12,6 @@ package org.cloudbus.cloudsim.examples;
  */
 public final class Params {
 
-	/** TODO: replace with the last 4 digits of your student ID. */
 	public static final int S = 8047;
 
 	private Params() {
@@ -50,9 +47,6 @@ public final class Params {
 	public static final int RAM_LARGE_HOST = 65536;
 
 	// ---- VMs: three types (small / medium / large) ------------------------
-	// NOTE: the assignment sheet says exact VM-type specs are in the provided
-	// project file, which was not included in the upload - these values are
-	// reasonable assumptions (document them in your report).
 	public static final int VM_MIPS = 1000;
 	public static final long VM_IMAGE_SIZE = 1000;
 	public static final int VM_BW = 1000;
